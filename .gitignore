@@ -16,6 +16,10 @@ dist/
 # Local scan output and evidence should stay on the audit workstation.
 scans/
 
+# Objetivos de auditoria: no versionar (puede contener datos de cliente).
+targets.txt
+!targets.txt.example
+
 # OS/editor noise.
 .DS_Store
 Thumbs.db
